@@ -1,0 +1,161 @@
+.nav-container{
+    display: flex;
+    background-color: blanchedalmond;
+    height: 100px;
+    position: sticky;
+    top: 0;
+}
+.dld-container{
+    display: flex; 
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+}
+.dld-container h1{
+    background-color: orange;
+    border-radius: 35px;
+    height: 60px;
+    font-size: 50px;
+    width: 70px;
+    align-items: center;
+    text-align: center;
+    
+    
+}
+.btn{
+    border: 1px solid orange;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: larger;
+    color: black;
+    justify-content: center;
+    padding: 15px 30px 15px 30px;
+    height: max-content;
+    width: max-content;
+    align-items: center;
+}
+.links-container{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    align-items: center;
+}
+.links{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+.head-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-bottom: 1px solid black;
+}
+.head-container h1{
+    font-size: 70px;
+}
+.head-container p{
+    font-size: 20px;
+    color: gray;
+    text-align: justify;
+}
+.intro-container{
+    padding-left: 25px;
+    padding-right: 25px;
+}
+.img{
+    height: 550px;
+    width: 100%;
+}
+.contact-container{
+    display: flex;
+    justify-content: flex-start;
+    height: 50px;
+    gap: 80px;
+}
+.links1{
+    padding-top: 20px ;
+    padding-bottom: 20px;
+}
+.abt-sec-container{
+    background-color: gainsboro;
+    
+}
+.abt-container{
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    padding-bottom: 30px;
+}
+.lang-container{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 500px;
+}
+.lang-container p{
+    font-size: 25px;
+    color: gray;
+    background-color: white;
+    border-radius: 30px;
+    padding: 15px 15px;
+}
+.abt-head{
+    font-size: 30px;
+}
+.abt p{
+    font-size: 20px;
+    color: gray;
+    text-align: justify;
+    padding-right: 20px;
+}
+.edu-table{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 20px 30px;
+    align-items: center;
+}
+.tab-h{
+    font-size: 32px;
+    font-weight: bolder;
+}
+.tab-p{
+    font-size: 25px;
+    font-weight: normal;
+    text-align: center;
+}
+.bgclr{
+    background-color: rgba(220, 220, 220, 0.596);
+}
+.foot-container{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    padding-left: 30px;
+    
+}
+.foot{
+    font-size: large;
+}
+footer{
+    background-color: orange;
+    padding-top: 30px;
+}
+.line {
+    border: none;
+    height: 1px;
+    background-color: black;
+}
+
+.btn:hover{
+    background-color: orange;
+}
+.links:hover{
+    color: orange;
+}
+.bg-img:hover{
+    background-image:url(../asserts/Images/Anna-University-Tirunelveli-Region.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    linear-gradient(rgba(0, 0, 0, 0.5),
+                        rgba(0, 0, 0, 0.5)
+    
+}
