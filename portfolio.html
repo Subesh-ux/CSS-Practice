@@ -8,8 +8,8 @@
     <title>My Portfolio</title>
 </head>
 
-<body>
-    <nav class="nav-container">
+<body >
+    <nav class="nav-container"id="home-page">
         <div class="dld-container">
             <div>
                 <h1>S</h1>
@@ -22,24 +22,27 @@
         </div>
         <div class="links-container">
             <div>
-                <a href="#1" class="links">About Me</a>
+                <a href="#home-page" class="links">Home</a>
             </div>
             <div>
-                <a href="#2" class="links">Education</a>
+                <a href="#about-page" class="links">About Me</a>
             </div>
             <div>
-                <a href="#3" class="links">Projects</a>
+                <a href="#education-page" class="links">Education</a>
             </div>
             <div>
-                <a href="#4" class="links">Internship</a>
+                <a href="#project-page" class="links">Projects</a>
             </div>
             <div>
-                <a href="#5" class="links">Contact</a>
+                <a href="#intern-page" class="links">Internship</a>
+            </div>
+            <div>
+                <a href="#contact-page" class="links">Contact</a>
             </div>
         </div>
     </nav>
 
-    <div class="head-container">
+    <div class="head-container" >
         <div class="intro-container">
             <h1>
                 I'm <span>Subesh</span> <br>
@@ -53,9 +56,9 @@
             <img src="./asserts/Images/Subesh.jpg" class="img" alt="This is the image">
         </div>
     </div>
-    <div class="abt-sec-container">
+    <div class="abt-sec-container" id="about-page">
         <div>
-            <div class="abt-head" id="1">
+            <div class="abt-head" >
                 <br><br>
                 <h1>
                     About Me
@@ -91,8 +94,8 @@
         </div>
     </div>
     <br><br>
-    <div class="edu-container bg-img">
-        <div class="abt-head" id="2">
+    <div class="edu-container bg-img"id="education-page">
+        <div class="abt-head" >
             <h1>Education</h1>
             <hr>
         </div>
@@ -131,8 +134,8 @@
         </div>
         <br><br>
     </div>
-    <div class="edu-container">
-        <div class="abt-head" id="3">
+    <div class="edu-container" id="project-page">
+        <div class="abt-head" >
             <h1>Projects</h1>
             <hr>
         </div>
@@ -160,7 +163,7 @@
                 <p class="tab-p"><b>Technologies Used </b><br>Matlab | Simulink | ANFIS</p>
             </div>
         </div><br><br>
-        <div class="edu-container bgclr" id="4">
+        <div class="edu-container bgclr" id="intern-page">
             <div class="abt-head">
                 <h1>Internship</h1>
                 <hr>
@@ -179,7 +182,7 @@
             </div><br><br>
         </div>
         <footer>
-            <div class="foot-container" id="5">
+            <div class="foot-container" id="contact-page">
                 <div>
                     <p class="foot-head">
                         Do you want to know <br>more about me?
@@ -201,7 +204,11 @@
                     
                 </div>
                 <div class="foot-dwd-container">
-                        <a href="./asserts/pdfs/SUBESH_M_FlowCV_Resume_2026-07-06.pdf " class="foot-dwd" >Download CV</a>
+                       <a href="./asserts/pdfs/SUBESH_M_FlowCV_Resume_2026-07-06.pdf"
+                            download
+                            class="foot-dwd">
+                            Download CV
+                        </a>
                 </div>
                 <div class="social-container">
                     <div class="social-icons">

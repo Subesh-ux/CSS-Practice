@@ -217,3 +217,11 @@ footer{
 .social-links:hover{
     transform:scaleX(-1) 
 }
+body:has(#home-page:target) .links[href="#home-page"],
+body:has(#about-page:target) .links[href="#about-page"],
+body:has(#education-page:target) .links[href="#education-page"],
+body:has(#project-page:target) .links[href="#project-page"],
+body:has(#intern-page:target) .links[href="#intern-page"],
+body:has(#contact-page:target) .links[href="#contact-page"] {
+    text-decoration: underline;
+}
