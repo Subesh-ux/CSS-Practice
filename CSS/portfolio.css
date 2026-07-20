@@ -53,6 +53,9 @@
 .head-container h1{
     font-size: 70px;
 }
+h1 span {
+    color: orange;
+}
 .head-container p{
     font-size: 20px;
     color: gray;
@@ -126,23 +129,78 @@
     background-color: rgba(220, 220, 220, 0.596);
 }
 .foot-container{
-    display: grid;
-    grid-template-columns: 3fr 1fr;
-    padding-left: 30px;
-    
-}
-.foot{
-    font-size: large;
+    padding: 10px 100px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 40px;
 }
 footer{
-    background-color: orange;
+    background-color: rgb(117, 18, 18);
     padding-top: 30px;
 }
-.line {
-    border: none;
-    height: 1px;
-    background-color: black;
+
+.foot-head{
+    
+    font-size: 80px;
 }
+.contacts{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    align-items: center;
+    gap: 30px;
+}
+.sub-contacts{
+    padding: 20px 100px 20px 20px;
+    border: 0.5px solid rgba(255, 255, 255, 0.438);
+    font-size: large;
+    
+}
+.contact-link{
+    text-decoration: none;
+    height: max-content;
+    font-size: large;
+    color: white;
+    width: 100%;
+}
+
+.foot-dwd{
+    text-decoration: none;
+    color: rgb(117, 18, 18);
+    width: 100%;
+    font-size: x-large;
+    height: max-content;
+    
+}
+.foot-dwd-container{
+    padding: 20px  ;
+    
+    background-color: blanchedalmond;
+    text-align: center;
+    height: max-content;
+}
+.social-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.social-icons{
+    display: flex;
+    gap: 20px; 
+    
+}
+.social-links{
+    color: white;
+    height: max-content;
+    width: max-content;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.089);
+    transition: all 0.3s ease;
+}
+.social-container p {
+    font-size: large;
+}
+
 
 .btn:hover{
     background-color: orange;
@@ -154,7 +212,8 @@ footer{
     background-image:url(../asserts/Images/Anna-University-Tirunelveli-Region.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    background-attachment: fixed;
-    
-    
+    background-attachment: fixed;  
+}
+.social-links:hover{
+    transform:scaleX(-1) 
 }
