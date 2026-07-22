@@ -1,55 +1,163 @@
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Grid-Template</title>
-      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .text-align {
+            text-align: justify;
+        }
+
+        a:hover {
+            transform: scale(1.2);
+        }
+
+        i,
+        a {
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        i:hover {
+            transform: scale(1.2);
+        }
+    </style>
 </head>
-<body>
-    <div class="fluid-container " style="height: 100px;">
-        <div class="row">
-            <div class="col-8"></div>
-            <div class="col-4">
-                <a href="#">Home</a>
-                <i class="bi bi-person-circle"></i>
+
+<body class="bg-secondary">
+    <div class="container-fluid bg-dark position-sticky " style="height: 100px; top: 0;">
+        <div class="row px-3  align-items-center h-100">
+            <div class="col-2">
+                <i class="bi bi-person-badge-fill text-info fs-1"></i>
+            </div>
+            <div class="col-8">
+                <div class="row  ">
+                    <div class="col-2 text-center ">
+                        <a href="#about-section" class="text-decoration-none text-info h5  ">About</a>
+                    </div>
+                    <div class="col-2 text-center">
+                        <a href="#journey-section" class="text-decoration-none text-info h5 ">Journey</a>
+                    </div>
+                    <div class="col-2 text-center">
+                        <a href="#skill-section" class="text-decoration-none text-info h5 ">Skills</a>
+                    </div>
+                    <div class="col-2 text-center">
+                        <a href="#goal-section" class="text-decoration-none text-info h5 ">Goal</a>
+                    </div>
+                    <div class="col-2 text-center">
+                        <a href="#hobby-section" class="text-decoration-none text-info h5">Hobbies</a>
+                    </div>
+                    <div class="col-2 text-center">
+                        <a href="#strenght-section" class="text-decoration-none text-info h5">Strenghts</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-2 text-end">
+                <i class="bi bi-person-circle text-info fs-2 text-end"></i>
             </div>
         </div>
     </div>
-    <div class="container">
-        <div class="row">
+    <div class="container-fluid px-0 ">
+        <div class="row g-0">
             <div class="col-6">
-                <img src="./asserts/Images/Subesh.jpg" alt="">
+                <img src="./asserts/Images/subesh2.jpeg" alt="This is my image" class="w-100 position-sticky"
+                    style="top: 100px; height: calc(100vh - 100px);">
             </div>
-            <div class="col-6">
+            <div class="col-6 mt-3 align-items-start px-3">
                 <div>
-                    <h1>About Me</h1>
-                    <p>I’m Subesh M, a passionate and aspiring Full Stack Developer from Nagercoil, Tamil Nadu. I recently completed my Bachelor of Engineering in Electronics and Communication Engineering (ECE) from Anna University Regional Campus, Tirunelveli.</p>
+                    <p class="h1 text-info text-decoration-underline" id="about-section">About Me</p>
+                    <p class="text-light text-align px-2 ">I’m Subesh M, a passionate and aspiring Full Stack Developer
+                        from Nagercoil, Tamil Nadu. I recently completed my Bachelor of Engineering in Electronics and
+                        Communication Engineering (ECE) from Anna University Regional Campus, Tirunelveli.
+
+                        Although my academic background is in electronics and communication, I have developed a strong
+                        interest in software development and web technologies. I enjoy exploring how websites and
+                        applications are designed, developed, and connected to create useful solutions. My goal is to
+                        combine my technical knowledge, creativity, and problem-solving abilities to build efficient and
+                        user-friendly applications.</p>
                 </div>
                 <div>
-                    <h1>My Journey</h1>
-                    <p>Although my academic background is in ECE, my passion for technology and web development has motivated me to build my career in the software industry. I enjoy learning new technologies, creating websites, and developing solutions to real-world problems.</p>
+                    <p class="h1 text-info text-decoration-underline" id="journey-section">My Journey</p>
+                    <p class="text-light text-align px-2">My journey into software development began with my interest in
+                        learning how websites work. I started by learning the fundamentals of HTML and CSS, which helped
+                        me understand the structure and design of web pages. As I continued learning, I explored Python,
+                        Bootstrap, and JavaScript to expand my knowledge of web development.
+
+                        Coming from an ECE background, transitioning into software development has been a new and
+                        exciting challenge for me. However, I believe that learning is a continuous process, and I am
+                        constantly working on improving my technical skills through practice, projects, and hands-on
+                        experience.
+
+                        I enjoy creating websites, experimenting with different layouts and designs, and developing
+                        solutions to real-world problems. Every project gives me an opportunity to learn something new
+                        and improve my understanding of development.</p>
                 </div>
                 <div>
-                    <h1>Technical Skills</h1>
-                    <p>I have a strong foundation in HTML, CSS, Python, and Bootstrap, and I am continuously improving my knowledge of JavaScript and Full Stack Development.</p>
+                    <p class="h1 text-info text-decoration-underline" id="skill-section">Technical Skills</p>
+                    <p class="text-light text-align px-2">I have a strong foundation in HTML and CSS, which I use to
+                        create structured and visually appealing web pages. I also have experience with Bootstrap, which
+                        helps me design responsive and user-friendly layouts more efficiently.
+
+                        I have knowledge of Python and am currently improving my skills in JavaScript and Full Stack
+                        Development. I am continuously working to strengthen my understanding of front-end development,
+                        back-end programming, databases, and the overall development process.</p>
                 </div>
                 <div>
-                    <h1>Carrer Goal</h1>
-                    <p>My goal is to become a skilled Full Stack Developer and grow in the software industry by continuously learning new technologies and gaining practical experience.</p>
+                    <p class="h1 text-info text-decoration-underline" id="goal-section">Career Goal</p>
+                    <p class="text-light text-align px-2">My goal is to become a skilled and professional Full Stack
+                        Developer. I want to develop a strong understanding of both front-end and back-end technologies
+                        and gain practical experience by working on real-world projects.
+
+                        I aspire to build applications that are useful, efficient, and user-friendly. I am eager to work
+                        in a professional environment where I can apply my knowledge, learn from experienced developers,
+                        and continuously improve my skills.
+
+                        As a developer, I believe that technology is constantly evolving, so I am committed to
+                        continuous learning and adapting to new tools and technologies throughout my career.</p>
                 </div>
                 <div>
-                    <h1>Achievments</h1>
-                    <p>I was a runner-up in the CM Trophy at the college level. I have also participated in various cricket competitions and have a strong interest in sports.</p>
+                    <p class="h1 text-info text-decoration-underline">Achievements</p>
+                    <p class="text-light text-align px-2">One of my proud achievements was being a runner-up in the CM
+                        Trophy at the college level. Cricket has always been one of my biggest interests, and
+                        participating in competitive tournaments has helped me develop qualities such as teamwork,
+                        discipline, dedication, and perseverance.
+
+                        I have also participated in various cricket competitions and sports activities. These
+                        experiences have taught me the importance of working as a team, handling pressure, and
+                        continuing to work hard even when facing challenges.</p>
                 </div>
                 <div>
-                    <h1>Hobbies & Intrests</h1>
-                    <p>Apart from technology, I enjoy playing cricket and watching movies. Cricket is one of my biggest interests, and I enjoy both playing and following the sport.</p>
+                    <p class="h1 text-info text-decoration-underline" id="hobby-section">Hobbies & Interests</p>
+                    <p class="text-light text-align px-2">Apart from technology and software development, cricket is one
+                        of my biggest interests. I enjoy playing cricket and following the sport. Playing cricket helps
+                        me stay active and has also taught me important values such as teamwork, leadership, discipline,
+                        and determination.
+
+                        I also enjoy watching movies during my free time. Movies allow me to relax and explore different
+                        stories, characters, and perspectives.</p>
+                </div>
+                <div>
+                    <p class="h1 text-info text-decoration-underline" id="strenght-section">My Strenghts</p>
+                    <p class="text-light text-align px-2">I consider myself a quick learner, dedicated individual, and
+                        problem solver. I enjoy learning new concepts and challenging myself to improve my skills.
+
+                        One of my strengths is my willingness to learn and adapt to new technologies. Even though I come
+                        from an ECE background, I have taken the initiative to learn software development and build my
+                        career in the IT industry.
+
+                        I believe that every challenge is an opportunity to learn, improve, and grow. With dedication,
+                        continuous learning, and practical experience, I am working towards becoming a successful Full
+                        Stack Developer.</p>
                 </div>
             </div>
         </div>
     </div>
-    
+
 </body>
+
 </html>
